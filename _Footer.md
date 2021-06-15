@@ -1,1 +1,1 @@
-_Open to all Technologies_
+[Project Details](https://github.com/mahaveer-rulaniya/healthify-agriTech)            ||               [Website](https://techvee.live/healthify-agritech.html)                  ||                 [Learning Resources](https://rebrand.ly/ds-course-vee)
