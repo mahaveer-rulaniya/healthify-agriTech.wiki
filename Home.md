@@ -29,6 +29,5 @@ In this Project, we will Design web applications for the Prediction of some of t
 - Kapil Kunt
 - Kailash Thalore
 - Vivek Bhati
-- Bharat Godara
 - Arvind
 - Jayant Agarwal
